@@ -62,10 +62,10 @@ npm run dev            # Geliştirme sunucusunu başlatır (JWT_SECRET yoksa ba�
 ```
 Sunucu `http://localhost:3000` adresinde çalışmaya başlar.
 
-### Testleri Çalıştırma
+### Testleri Çalıştırma 
 - Otomatik doğrulama testi:
   ```bash
-  cd backend
+   cd backend
   npm test
   ```
 - Newman ile Postman koleksiyonu (sunucu `npm run dev` ile çalışırken):
